@@ -24,6 +24,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/etc/acdbdata/Mi/model924_eai_int8_8850.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/model924_eai_int8_8850.eai \
     vendor/xiaomi/songyuan/proprietary/odm/etc/acdbdata/Mi/model9414_eai_int8_8850.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/model9414_eai_int8_8850.eai \
     vendor/xiaomi/songyuan/proprietary/odm/etc/acdbdata/Mi/model_eai_int8_8850_970k_AIoff.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/model_eai_int8_8850_970k_AIoff.eai \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/audio/mis_audioled_configs.bin:$(TARGET_COPY_OUT_ODM)/etc/audio/mis_audioled_configs.bin \
     vendor/xiaomi/songyuan/proprietary/odm/etc/audio/mis_gameop_configs.bin:$(TARGET_COPY_OUT_ODM)/etc/audio/mis_gameop_configs.bin \
     vendor/xiaomi/songyuan/proprietary/odm/etc/audio/mis_head.bin:$(TARGET_COPY_OUT_ODM)/etc/audio/mis_head.bin \
     vendor/xiaomi/songyuan/proprietary/odm/etc/audio/mis_head_spatial.bin:$(TARGET_COPY_OUT_ODM)/etc/audio/mis_head_spatial.bin \
@@ -1047,6 +1048,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/external_camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/external_camera_config.xml \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/hrtf5c.bin:$(TARGET_COPY_OUT_VENDOR)/etc/hrtf5c.bin \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/init/avf_qcvm_manager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/avf_qcvm_manager.rc \
+    vendor/xiaomi/songyuan/proprietary/vendor/etc/init/ozonotify-1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ozonotify-1.0-service.rc \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/init/vendor.qti.qtvm.proxyclient-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qtvm.proxyclient-service.rc \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/thermal-map.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-map.conf \
@@ -1086,21 +1088,28 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/vendor/lib64/libzerocopy.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libzerocopy.dylib.so
 
 PRODUCT_PACKAGES += \
+    com.android.ozoaudio.notify-V1-ndk \
     libAIHDIcon \
     libRecordCNN \
     libSEESalt \
     libSNPESample \
     libUSTANative \
+    libav_ozoencoder \
     libcamera2ndk_vendor \
     libcameraobserver \
     libcameraopt \
     libdng_sdk-songyuan \
     libheichal_qcom \
     libmialgo \
+    libmisoundsa_pad \
     libnova \
     libopencl_loader \
     libopencv_core \
     libopencv_imgproc \
+    libozoaudio \
+    libozoaudioutils \
+    libozocapability \
+    libozotensorflowlite_c \
     libproj_qmot_tracker \
     libproj_sot \
     libDLDPP_skel \
@@ -1119,9 +1128,12 @@ PRODUCT_PACKAGES += \
     libsvDescMatchImpl_dsp_skel \
     libsvDescMatch_dsp \
     libsvdsp \
+    libsvswdsp \
+    libsvswdsp_skel \
     libvpp_frc \
     libvpp_gfrc_networks \
     libvpp_svc_skel \
+    libozoaidl \
     vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk \
     vendor.xiaomi.hardware.aidl.intentaware-V1-ndk \
     vendor.xiaomi.hardware.aon-V1-ndk \
@@ -1592,6 +1604,7 @@ PRODUCT_PACKAGES += \
     libharbo \
     libharbo_se \
     libhme \
+    libhta_hexagon_runtime_qnn \
     libhwliqinterface2 \
     libhwlispcffdump \
     libipebpsstriping \
@@ -1746,6 +1759,8 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libmialgo_supernight_capture_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_tracker_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
+    MiSound \
+    XMRemoteController \
     xiaomi-modem-common \
     avf_qcvm_manager.xml \
     android.hardware.biometrics.face-v4.xml \
