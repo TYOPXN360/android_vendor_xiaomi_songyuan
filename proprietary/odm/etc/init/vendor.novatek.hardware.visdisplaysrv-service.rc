@@ -4,4 +4,4 @@ service hal_visdisplaysrv_default /odm/bin/hw/vendor.novatek.hardware.visdisplay
     class hal
     user root
     group root
-    ##disabled
+    disabled
