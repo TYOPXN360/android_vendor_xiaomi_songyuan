@@ -719,6 +719,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/etc/dqe/video_parameter_config.ini:$(TARGET_COPY_OUT_ODM)/etc/dqe/video_parameter_config.ini \
     vendor/xiaomi/songyuan/proprietary/odm/etc/dqe/whitelist_app.json:$(TARGET_COPY_OUT_ODM)/etc/dqe/whitelist_app.json \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/android.hardware.gnss-aidl-service-qti.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.gnss-aidl-service-qti.rc \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/init/android.hardware.weaver-service.thales.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.weaver-service.thales.rc \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/init.boled.lightsensor.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.boled.lightsensor.rc \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/miaon_frame.rc:$(TARGET_COPY_OUT_ODM)/etc/init/miaon_frame.rc \
@@ -738,6 +740,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nci.conf \
     vendor/xiaomi/songyuan/proprietary/odm/etc/mdss_dsi_songyuan_42_0d_0a_dsc_cmd_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_songyuan_42_0d_0a_dsc_cmd_mi.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/me_config.xml:$(TARGET_COPY_OUT_ODM)/etc/me_config.xml \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/permissions/android.hardware.strongbox_keystore-thales.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.strongbox_keystore-thales.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/scene_temp.xml:$(TARGET_COPY_OUT_ODM)/etc/scene_temp.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/sensors/config/ak7323.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/ak7323.json \
     vendor/xiaomi/songyuan/proprietary/odm/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/chre_dynamic_sensors.json \
@@ -1458,6 +1461,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.stubv1.chi \
     com.xiaomi.xmdevprotection.tokmd \
     com.xiaomi.xmxmessage2center \
+    ese_weaver_thales \
     camera.qcom.core \
     camera.qcom.sm8850 \
     camera.qcom \
@@ -1612,6 +1616,10 @@ PRODUCT_PACKAGES += \
     libipebpsstriping480 \
     libiqdbgmgr \
     libisphwsetting \
+    libjc_keymint-thales \
+    libjc_keymint_transport-thales \
+    libjc_weaver_transport \
+    libkeymint_empty-thales \
     liblegendmsg \
     liblocalFlickerDet \
     libmage \
@@ -1714,6 +1722,7 @@ PRODUCT_PACKAGES += \
     libvega_common \
     libwa_opticalzoom_fusion \
     libwa_widelens_undistort \
+    libweaver_empty-thales \
     libxmi_slow_motion_mein \
     libapn_dsp_skel \
     libbitml_nsp_81na_skel \
@@ -1764,9 +1773,14 @@ PRODUCT_PACKAGES += \
     xiaomi-modem-common \
     avf_qcvm_manager.xml \
     android.hardware.biometrics.face-v4.xml \
+    android.hardware.gnss-aidl-service-qti.xml \
+    android.hardware.security.keymint-service.strongbox-thales.xml \
+    android.hardware.security.sharedsecret-service.strongbox-thales.xml \
+    android.hardware.weaver-service.thales.xml \
     dvs-aidl-service.xml \
     miaon_frame.xml \
     vendor.novatek.hardware.visdisplaysrv.xml \
+    vendor.qti.gnss-service.xml \
     vendor.xiaomi.hardware.aon.auth.xml \
     vendor.xiaomi.hardware.miauthsecretd.xml \
     vendor.xiaomi.hardware.seaaudio.xml \
@@ -1776,6 +1790,8 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-memory \
     camera-preamble.json \
     android.hardware.nfc-service-st \
+    android.hardware.security.keymint-service.strongbox-thales \
+    android.hardware.weaver-service.thales \
     dvs-aidl-service \
     miaon_frame \
     mifaced \
