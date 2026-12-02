@@ -740,6 +740,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nci.conf \
     vendor/xiaomi/songyuan/proprietary/odm/etc/mdss_dsi_songyuan_42_0d_0a_dsc_cmd_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_songyuan_42_0d_0a_dsc_cmd_mi.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/me_config.xml:$(TARGET_COPY_OUT_ODM)/etc/me_config.xml \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/permissions/android.hardware.nfc.ese.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.nfc.ese.xml \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/permissions/android.hardware.se.omapi.ese.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.se.omapi.ese.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/permissions/android.hardware.strongbox_keystore-thales.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.strongbox_keystore-thales.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/scene_temp.xml:$(TARGET_COPY_OUT_ODM)/etc/scene_temp.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/sensors/config/ak7323.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/ak7323.json \
