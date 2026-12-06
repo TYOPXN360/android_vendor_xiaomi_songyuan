@@ -719,6 +719,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/etc/dqe/video_parameter_config.ini:$(TARGET_COPY_OUT_ODM)/etc/dqe/video_parameter_config.ini \
     vendor/xiaomi/songyuan/proprietary/odm/etc/dqe/whitelist_app.json:$(TARGET_COPY_OUT_ODM)/etc/dqe/whitelist_app.json \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/android.hardware.gnss-aidl-service-qti.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.gnss-aidl-service-qti.rc \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/init/android.hardware.weaver-service.thales.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.weaver-service.thales.rc \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/init.boled.lightsensor.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.boled.lightsensor.rc \
     vendor/xiaomi/songyuan/proprietary/odm/etc/init/miaon_frame.rc:$(TARGET_COPY_OUT_ODM)/etc/init/miaon_frame.rc \
@@ -1461,6 +1463,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.stubv1.chi \
     com.xiaomi.xmdevprotection.tokmd \
     com.xiaomi.xmxmessage2center \
+    ese_weaver_thales \
     camera.qcom.core \
     camera.qcom.sm8850 \
     camera.qcom \
@@ -1615,6 +1618,9 @@ PRODUCT_PACKAGES += \
     libipebpsstriping480 \
     libiqdbgmgr \
     libisphwsetting \
+    libjc_keymint-thales \
+    libjc_keymint_transport-thales \
+    libjc_weaver_transport \
     libkeymint_empty-thales \
     liblegendmsg \
     liblocalFlickerDet \
@@ -1770,6 +1776,9 @@ PRODUCT_PACKAGES += \
     avf_qcvm_manager.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.gnss-aidl-service-qti.xml \
+    android.hardware.security.keymint-service.strongbox-thales.xml \
+    android.hardware.security.sharedsecret-service.strongbox-thales.xml \
+    android.hardware.weaver-service.thales.xml \
     dvs-aidl-service.xml \
     miaon_frame.xml \
     vendor.novatek.hardware.visdisplaysrv.xml \
@@ -1783,6 +1792,8 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-memory \
     camera-preamble.json \
     android.hardware.nfc-service-st \
+    android.hardware.security.keymint-service.strongbox-thales \
+    android.hardware.weaver-service.thales \
     dvs-aidl-service \
     miaon_frame \
     mifaced \
