@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TrackCustomEfxConfig author="TrackCustomEfxTool" project_info="TrackCustomEfxProject"
+                      last_mod_date="20260630" format_version="2.0.0" scenario_num="5">
+  <Scenario id="0" name="BYPASS">
+    <MatchedNames max_name_len="127"/>
+    <Variant id="0" type="NORMAL" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="1" type="LOWPOWER" follow="1" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="2" type="ULTRA_LOWPOWER" follow="1" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="3" type="EXTREME_LOWPOWER" follow="1" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+  </Scenario>
+  <Scenario id="1" name="GAME">
+    <MatchedNames max_name_len="127">
+      <PackageName name="com.tencent.tmgp.sgame"/>
+      <PackageName name="com.tencent.tmgp.speedmobile"/>
+    </MatchedNames>
+    <Variant id="0" type="NORMAL" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="2">
+          <PEQBandEntry enable="0" order="1" type="HighPass" fc="20.000000" gain_db="0.000000"
+                        q_val="0.995000"/>
+          <PEQBandEntry enable="0" order="1" type="Peak" fc="860.000000" gain_db="-18.600000"
+                        q_val="0.995000"/>
+        </ParamMeta>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="1" type="LOWPOWER" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="-2.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="2" type="ULTRA_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="3" type="EXTREME_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+  </Scenario>
+  <Scenario id="2" name="SVA">
+    <MatchedNames max_name_len="127">
+      <PackageName name="com.autonavi.minimap"/>
+      <PackageName name="com.baidu.BaiduMap"/>
+      <PackageName name="com.tencent.map"/>
+      <PackageName name="com.google.android.apps.maps"/>
+    </MatchedNames>
+    <Variant id="0" type="NORMAL" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="-4.500000" peq_band_num="1">
+          <PEQBandEntry enable="1" order="1" type="HighPass" fc="200.000000" gain_db="0.000000"
+                        q_val="0.995000"/>
+        </ParamMeta>
+        <ParamRawEntry smpr="8000" section_num="1" sos="0.92704033851624, -0.92704033851624, 0.00000000000000, -0.85408067703247, 0.00000000000000"/>
+        <ParamRawEntry smpr="11025" section_num="1" sos="0.94602715969086, -0.94602715969086, 0.00000000000000, -0.89205425977707, 0.00000000000000"/>
+        <ParamRawEntry smpr="12000" section_num="1" sos="0.95020198822021, -0.95020198822021, 0.00000000000000, -0.90040403604507, 0.00000000000000"/>
+        <ParamRawEntry smpr="16000" section_num="1" sos="0.96219521760941, -0.96219521760941, 0.00000000000000, -0.92439049482346, 0.00000000000000"/>
+        <ParamRawEntry smpr="22050" section_num="1" sos="0.97228699922562, -0.97228699922562, 0.00000000000000, -0.94457399845123, 0.00000000000000"/>
+        <ParamRawEntry smpr="24000" section_num="1" sos="0.97448229789734, -0.97448229789734, 0.00000000000000, -0.94896453619003, 0.00000000000000"/>
+        <ParamRawEntry smpr="32000" section_num="1" sos="0.98074072599411, -0.98074072599411, 0.00000000000000, -0.96148145198822, 0.00000000000000"/>
+        <ParamRawEntry smpr="44100" section_num="1" sos="0.98595160245895, -0.98595160245895, 0.00000000000000, -0.97190326452255, 0.00000000000000"/>
+        <ParamRawEntry smpr="48000" section_num="1" sos="0.98707842826843, -0.98707842826843, 0.00000000000000, -0.97415685653687, 0.00000000000000"/>
+      </Params>
+    </Variant>
+    <Variant id="1" type="LOWPOWER" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="-4.500000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="2" type="ULTRA_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="3" type="EXTREME_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+  </Scenario>
+  <Scenario id="3" name="VIDEO">
+    <MatchedNames max_name_len="127">
+      <PackageName name="com.ss.android.ugc.aweme"/>
+      <PackageName name="com.xingin.xhs"/>
+      <PackageName name="com.smile.gifmaker"/>
+      <PackageName name="com.kuaishou.nebula"/>
+      <PackageName name="com.taobao.taobao"/>
+      <PackageName name="com.xunmeng.pinduoduo"/>
+      <PackageName name="com.jingdong.app.mall"/>
+      <PackageName name="com.xiaomi.shop"/>
+      <PackageName name="com.sankuai.meituan"/>
+      <PackageName name="com.taobao.idlefish"/>
+      <PackageName name="com.achievo.vipshop"/>
+      <PackageName name="com.alibaba.wireless"/>
+      <PackageName name="com.tmall.wireless"/>
+      <PackageName name="com.taobao.live"/>
+      <PackageName name="com.sankuai.meituan.takeoutnew"/>
+      <PackageName name="com.android.browser"/>
+      <PackageName name="com.tencent.mtt"/>
+      <PackageName name="com.UCMobile"/>
+      <PackageName name="com.sina.weibo"/>
+      <PackageName name="com.weico.international"/>
+      <PackageName name="com.ss.android.article.news"/>
+      <PackageName name="com.zhihu.android"/>
+      <PackageName name="com.xs.fm"/>
+      <PackageName name="com.ss.android.auto"/>
+      <PackageName name="com.coolapk.market"/>
+      <PackageName name="cn.xuexi.android"/>
+      <PackageName name="com.tencent.qt.qtl"/>
+      <PackageName name="com.hupu.games"/>
+      <PackageName name="air.tv.douyu.android"/>
+      <PackageName name="com.twitter.android"/>
+      <PackageName name="com.ss.android.article.lite"/>
+      <PackageName name="com.sup.android.superb"/>
+      <PackageName name="cn.xiaochuankeji.tieba"/>
+      <PackageName name="com.cubic.autohome"/>
+      <PackageName name="com.tencent.news"/>
+      <PackageName name="com.videogo"/>
+      <PackageName name="com.gotokeep.keep"/>
+      <PackageName name="com.snapchat.android"/>
+      <PackageName name="com.ss.android.ugc.trill"/>
+      <PackageName name="com.zhiliaoapp.musically.go"/>
+      <PackageName name="in.mohalla.video"/>
+      <PackageName name="tv.danmaku.bili"/>
+      <PackageName name="com.ss.android.ugc.aweme.lite"/>
+    </MatchedNames>
+    <Variant id="0" type="NORMAL" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="-3.500000" peq_band_num="1">
+          <PEQBandEntry enable="1" order="1" type="HighPass" fc="280.000000" gain_db="0.000000"
+                        q_val="0.995000"/>
+        </ParamMeta>
+        <ParamRawEntry smpr="8000" section_num="1" sos="0.90057551860809, -0.90057551860809, 0.00000000000000, -0.80115103721619, 0.00000000000000"/>
+        <ParamRawEntry smpr="11025" section_num="1" sos="0.92596346139908, -0.92596346139908, 0.00000000000000, -0.85192692279816, 0.00000000000000"/>
+        <ParamRawEntry smpr="12000" section_num="1" sos="0.93158841133118, -0.93158841133118, 0.00000000000000, -0.86317682266235, 0.00000000000000"/>
+        <ParamRawEntry smpr="16000" section_num="1" sos="0.94783735275269, -0.94783735275269, 0.00000000000000, -0.89567470550537, 0.00000000000000"/>
+        <ParamRawEntry smpr="22050" section_num="1" sos="0.96161758899689, -0.96161758899689, 0.00000000000000, -0.92323517799377, 0.00000000000000"/>
+        <ParamRawEntry smpr="24000" section_num="1" sos="0.96462869644165, -0.96462869644165, 0.00000000000000, -0.92925733327866, 0.00000000000000"/>
+        <ParamRawEntry smpr="32000" section_num="1" sos="0.97323989868164, -0.97323989868164, 0.00000000000000, -0.94647985696793, 0.00000000000000"/>
+        <ParamRawEntry smpr="44100" section_num="1" sos="0.98044091463089, -0.98044091463089, 0.00000000000000, -0.96088182926178, 0.00000000000000"/>
+        <ParamRawEntry smpr="48000" section_num="1" sos="0.98200184106827, -0.98200184106827, 0.00000000000000, -0.96400374174118, 0.00000000000000"/>
+      </Params>
+    </Variant>
+    <Variant id="1" type="LOWPOWER" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="-4.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="2" type="ULTRA_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="3" type="EXTREME_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+  </Scenario>
+  <Scenario id="4" name="LONGVIDEO">
+    <MatchedNames max_name_len="127">
+      <PackageName name="com.vanced.android.youtube"/>
+      <PackageName name="com.google.android.apps.youtube.kids"/>
+    </MatchedNames>
+    <Variant id="0" type="NORMAL" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="1" type="LOWPOWER" follow="0" follow_variant="NORMAL">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="2" type="ULTRA_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+    <Variant id="3" type="EXTREME_LOWPOWER" follow="1" follow_variant="LOWPOWER">
+      <Params>
+        <ParamMeta overall_gain="0.000000" peq_band_num="0"/>
+        <ParamRawEntry smpr="8000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="11025" section_num="0" sos=""/>
+        <ParamRawEntry smpr="12000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="16000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="22050" section_num="0" sos=""/>
+        <ParamRawEntry smpr="24000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="32000" section_num="0" sos=""/>
+        <ParamRawEntry smpr="44100" section_num="0" sos=""/>
+        <ParamRawEntry smpr="48000" section_num="0" sos=""/>
+      </Params>
+    </Variant>
+  </Scenario>
+</TrackCustomEfxConfig>

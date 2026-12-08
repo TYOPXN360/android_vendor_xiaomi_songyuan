@@ -36,6 +36,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/etc/audio/sku_canoe/adsp_sleep_monitor.conf:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/adsp_sleep_monitor.conf \
     vendor/xiaomi/songyuan/proprietary/odm/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/audio/trackefx_config.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/trackefx_config.xml \
+    vendor/xiaomi/songyuan/proprietary/odm/etc/audio_game_effect_items.xml:$(TARGET_COPY_OUT_ODM)/etc/audio_game_effect_items.xml \
     vendor/xiaomi/songyuan/proprietary/odm/etc/camera/AIGesture/buling_1s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_1s.png \
     vendor/xiaomi/songyuan/proprietary/odm/etc/camera/AIGesture/buling_2s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_2s.png \
     vendor/xiaomi/songyuan/proprietary/odm/etc/camera/AIGesture/buling_3s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_3s.png \
