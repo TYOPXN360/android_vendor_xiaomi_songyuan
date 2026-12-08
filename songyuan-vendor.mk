@@ -1819,3 +1819,12 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_camera_qcom_core_so \
     vendor_lib64_hw_camera_qcom_so \
     vendor_lib64_hw_com_qti_chi_override_so
+
+# Stock 的 MiSans 字体与字体定制表（ro.miui.ui.font.mi_font_path 指向
+# /system/fonts/MiSansVF.ttf，mi_fonts_customization_xml 指向
+# /product/etc/mi_fonts_customization.xml）。stock 里 /system/fonts/MiSansVF.ttf
+# 是指向 /product/fonts/MiSansVF.ttf 的符号链接；PRODUCT_COPY_FILES 不能建链接，
+# 所以把真实字体直接装到 /system/fonts。
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/songyuan/proprietary/product/etc/mi_fonts_customization.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/mi_fonts_customization.xml \
+    vendor/xiaomi/songyuan/proprietary/product/fonts/MiSansVF.ttf:$(TARGET_COPY_OUT_SYSTEM)/fonts/MiSansVF.ttf
