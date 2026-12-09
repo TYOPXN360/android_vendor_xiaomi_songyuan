@@ -1,6 +1,6 @@
 {
     "config_name":"gameturbo_config",
-    "version":"2026070300",
+    "version":"2026102600",
     "product":"songyuan",
 
     "SUPER CORE": {
@@ -17,12 +17,14 @@
         "SUPERTOUCH_ENABLE_APP": [
             "com.tencent.tmgp.sgame",
             "com.tencent.tmgp.pubgmhd",
-            "com.tencent.tmgp.dfm"
+            "com.tencent.tmgp.dfm",
+            "com.tencent.tmgp.dfmexper"
         ],
         "PENDINGBUFFER_ENABLE_APP": [
             "com.tencent.tmgp.sgame",
             "com.tencent.tmgp.pubgmhd",
-            "com.tencent.tmgp.dfm"
+            "com.tencent.tmgp.dfm",
+            "com.tencent.tmgp.dfmexper"
         ]
     },
     "SUPER_CORE_BAR" : {    // 10001----[超核跟手]
@@ -40,7 +42,8 @@
             "com.tencent.mf.uam",
             "com.tencent.tmgp.cf",
             "com.tencent.tmgp.cod",
-            "com.tencent.tmgp.gnyx"
+            "com.tencent.tmgp.gnyx",
+            "com.tencent.tmgp.dfmexper"
         ],
         "GAME_MOBA_APP_LIST": [
             "com.tencent.tmgp.sgame"            //MOBA目前只有王者荣耀默认最高档
@@ -107,7 +110,8 @@
             "com.tencent.mf.uam",
             "com.tencent.tmgp.cf",
             "com.tencent.tmgp.cod",
-            "com.tencent.tmgp.gnyx"
+            "com.tencent.tmgp.gnyx",
+            "com.tencent.tmgp.dfmexper"
         ],
         "GAME_MOBA_APP_LIST": [
             "com.tencent.tmgp.sgame",
@@ -147,7 +151,8 @@
             "com.tencent.mf.uam",
             "com.tencent.tmgp.cf",
             "com.tencent.tmgp.cod",
-            "com.tencent.tmgp.gnyx"
+            "com.tencent.tmgp.gnyx",
+            "com.tencent.tmgp.dfmexper"
         ],
         "GAME_MOBA_APP_LIST": [
             "com.tencent.tmgp.sgame",
@@ -179,10 +184,11 @@
             {"com.tencent.tmgp.sgame":"APP_SET_SGAME"},
             {"com.tencent.tmgp.sgamece":"APP_SET_SGAME"},
             {"com.tencent.mf.uam":"APP_SET_SGAME"},
-            {"com.tencent.tmgp.pubgmhd":"APP_SET_SGAME"}
+            {"com.tencent.tmgp.pubgmhd":"APP_SET_SGAME"},
+            {"com.tencent.tmgp.dfm":"APP_SET_SGAME"},
+            {"com.tencent.tmgp.dfmexper":"APP_SET_SGAME"}
         ],
         "ADAPT":[
-            {"com.tencent.tmgp.dfm":"AREA_INFO_ADAPT"},
             {"com.tencent.tmgp.cod":"AREA_INFO_ADAPT"},
             {"com.tencent.tmgp.gnyx":"AREA_INFO_ADAPT"},
             {"com.tencent.tmgp.cf":"AREA_INFO_ADAPT"}
@@ -190,7 +196,9 @@
         "com.tencent.tmgp.sgame":"/mnt/vendor/persist/touch/sgame.json",
         "com.tencent.tmgp.sgamece":"/mnt/vendor/persist/touch/sgamece.json",
         "com.tencent.mf.uam":"/mnt/vendor/persist/touch/mf_uam.json",
-        "com.tencent.tmgp.pubgmhd":"/mnt/vendor/persist/touch/pubgmhd.json"
+        "com.tencent.tmgp.pubgmhd":"/mnt/vendor/persist/touch/pubgmhd.json",
+        "com.tencent.tmgp.dfm":"/mnt/vendor/persist/touch/dfm.json",
+        "com.tencent.tmgp.dfmexper":"/mnt/vendor/persist/touch/dfmexper.json"
     },
     "HOT_AREA_BAR" : {    // 10005----[智能热区]
         "SHOW_ITEM": true,
@@ -206,7 +214,8 @@
             "com.tencent.mf.uam",
             "com.tencent.tmgp.cf",
             "com.tencent.tmgp.cod",
-            "com.tencent.tmgp.gnyx"
+            "com.tencent.tmgp.gnyx",
+            "com.tencent.tmgp.dfmexper"
         ],
         "GAME_MOBA_APP_LIST": [
             "com.tencent.tmgp.sgame",

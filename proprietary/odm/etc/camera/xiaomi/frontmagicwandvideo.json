@@ -33,6 +33,30 @@
                     "NodePropertyValue": 1
                 }
             ]
+        },
+        {
+            "NodeName": "",
+            "NodeInstance": "virtualSinkbuffer1",
+            "NodeProperty":[
+                {
+                    "NodePropertyName": "isParticipatingInMetaDone",
+                    "NodePropertyValue": false
+                },
+                {
+                    "NodePropertyName":"NodeMask",
+                    "NodePropertyValue":1536
+                }
+            ]
+        },
+        {
+            "NodeName": "com.xiaomi.plugin.videowatermark",
+            "NodeInstance": "VideoWatermarkInstance0",
+            "NodeProperty": [
+                {
+                    "NodePropertyName": "NodeMask",
+                    "NodePropertyValue": 1
+                }
+            ]
         }
     ]
   },
@@ -72,14 +96,16 @@
                 "DstPort": {
                     "PortId": 0,
                     "NodeInstance": "VideoFilterInstance0",
-                    "PortFormat": "YUV420_NV12"
+                    "PortFormat": "YUV420_NV12",
+                    "BufferType": "Gralloc"
                 }
             },
             {
                 "SrcPort": {
                     "PortId": 0,
                     "NodeInstance": "VideoFilterInstance0",
-                    "PortFormat": "YUV420_NV12"
+                    "PortFormat": "YUV420_NV12",
+                    "BufferType": "Gralloc"
                 },
                 "DstPort": {
                 "PortId": 0,
@@ -117,6 +143,29 @@
                     "DstPort": {
                     "PortId": 1,
                     "NodeInstance": "SinkBuffer1"
+                }
+            },
+            {
+                "SrcPort": {
+                    "PortId": 1,
+                    "NodeInstance": "Y2YSplitInstance1",
+                    "PortFormat": "YUV420_NV12"
+                },
+                "DstPort": {
+                    "PortId": 1,
+                    "NodeInstance": "virtualSinkbuffer1"
+                }
+            },
+            {
+                "SrcPort": {
+                    "PortId": 0,
+                    "NodeInstance": "virtualSinkbuffer1"
+                },
+                "DstPort": {
+                    "PortId": 0,
+                    "NodeInstance": "VideoWatermarkInstance0",
+                    "PortFormat": "YUV420_NV12",
+                    "BufferType": "Gralloc"
                 }
             }
         ]

@@ -65,6 +65,16 @@
                      "NodePropertyValue":1536
                 }
             ]
+        },
+        {
+            "NodeName": "com.xiaomi.plugin.videowatermark",
+            "NodeInstance": "VideoWatermarkInstance0",
+            "NodeProperty": [
+                {
+                    "NodePropertyName": "NodeMask",
+                    "NodePropertyValue": 1
+                }
+            ]
         }
         ]
     },
@@ -176,6 +186,18 @@
             "DstPort": {
                 "PortId": 0,
                 "NodeInstance": "MovieEffectInstance0"
+            }
+        },
+        {
+            "SrcPort": {
+                "PortId": 1,
+                "NodeInstance": "MovieEffectInstance0"
+            },
+            "DstPort": {
+                "PortId": 0,
+                "NodeInstance": "VideoWatermarkInstance0",
+                "PortFormat": "YUV420_NV12",
+                "BufferType": "Gralloc"
             }
         },
         {

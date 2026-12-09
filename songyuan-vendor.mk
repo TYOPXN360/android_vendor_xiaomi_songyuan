@@ -1044,6 +1044,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/songyuan/proprietary/odm/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/vendor/etc/dolby_vision.cfg \
     vendor/xiaomi/songyuan/proprietary/odm/vendor/persist/display/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/vendor/persist/display/dolby_vision.cfg \
     vendor/xiaomi/songyuan/proprietary/product/etc/device_features/songyuan.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/device_features/songyuan.xml \
+    vendor/xiaomi/songyuan/proprietary/product/etc/mi_fonts_customization.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/mi_fonts_customization.xml \
+    vendor/xiaomi/songyuan/proprietary/product/fonts/MiSansVF.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/MiSansVF.ttf \
     vendor/xiaomi/songyuan/proprietary/vendor/bin/vendor.qti.qtvm.proxyclient-service:$(TARGET_COPY_OUT_VENDOR)/bin/vendor.qti.qtvm.proxyclient-service \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/audio/sku_canoe/mcs_defs_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/mcs_defs_canoe_mtp.xml \
     vendor/xiaomi/songyuan/proprietary/vendor/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml \
@@ -1819,12 +1821,3 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_camera_qcom_core_so \
     vendor_lib64_hw_camera_qcom_so \
     vendor_lib64_hw_com_qti_chi_override_so
-
-# Stock 的 MiSans 字体与字体定制表（ro.miui.ui.font.mi_font_path 指向
-# /system/fonts/MiSansVF.ttf，mi_fonts_customization_xml 指向
-# /product/etc/mi_fonts_customization.xml）。stock 里 /system/fonts/MiSansVF.ttf
-# 是指向 /product/fonts/MiSansVF.ttf 的符号链接；PRODUCT_COPY_FILES 不能建链接，
-# 所以把真实字体直接装到 /system/fonts。
-PRODUCT_COPY_FILES += \
-    vendor/xiaomi/songyuan/proprietary/product/etc/mi_fonts_customization.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/mi_fonts_customization.xml \
-    vendor/xiaomi/songyuan/proprietary/product/fonts/MiSansVF.ttf:$(TARGET_COPY_OUT_SYSTEM)/fonts/MiSansVF.ttf

@@ -555,6 +555,22 @@ isVideoBeautifierSupported=TRUE
 isVideoBeautyEISSupported=TRUE
 isVideoBeautyScreenshotSupported=TRUE
 
+# Videowatermark Support Case Mask:
+# Bit[9] - 8k30fps
+# Bit[8] - 8k24fps
+# Bit[7] - 4k120fps
+# Bit[6] - 4k60fps
+# Bit[5] - 4k30fps
+# Bit[4] - 4k24fps
+# Bit[3] - 1080p60fps
+# Bit[2] - 1080p30fps
+# Bit[1] - 1080p24fps
+# Bit[0] - 720p30fps
+# videoWatermarkQualityMask for dolby off;videoWatermarkDolbyQualityMask for dolby on
+videoWatermarkQualityMask=0x07F
+videoWatermarkDolbyQualityMask=0x03F
+videoWatermarkSuperEisQualityMask=0xC0C
+
 # 0000 0001 Non-sat SuperEIS
 # 0000 0010 sat SuperEIS
 videoSuperEisSupportFeature=0x1
