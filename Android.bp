@@ -22760,11 +22760,6 @@ android_app_import {
     name: "MiSound",
     owner: "xiaomi",
     apk: "proprietary/product/app/MiSound/MiSound.apk",
-    // Sign with the ROM's own platform key. The APK is preprocessed by the
-    // mishim fixup during extraction, but that signs with the key of the tree
-    // the extraction ran in; a presigned import would keep that foreign key
-    // and lose the signature-level permissions MiSound needs
-    // (WRITE_SECURE_SETTINGS, MODIFY_AUDIO_ROUTING).
     certificate: "platform",
     dex_preopt: {
         enabled: false,
